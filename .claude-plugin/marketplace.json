@@ -1,0 +1,18 @@
+{
+  "name": "denetci-ajani",
+  "owner": {
+    "name": "Deniz Arsan"
+  },
+  "metadata": {
+    "description": "Denetçi: kullanıcının cümlelerini maddeye çevirip her maddeyi gerçek çıktıda doğrulayan, tek bir eksikte bile işi durduran bağımsız son kapı ajanı.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "denetci-ajani",
+      "source": "./",
+      "description": "Denetçi: kullanıcının cümlelerini maddeye çevirip her maddeyi gerçek çıktıda doğrulayan, tek bir eksikte bile işi durduran bağımsız son kapı ajanı.",
+      "version": "0.1.0"
+    }
+  ]
+}
