@@ -60,6 +60,7 @@ satırda bildirir.
 - [translation-bible](https://github.com/denizpan/translation-bible): profesyonel çeviri ve doğal yazım standartları (İngilizce)
 - [kling-ai-skill](https://github.com/denizpan/kling-ai-skill): Kling AI video rehberi
 - [elevenlabs-skill](https://github.com/denizpan/elevenlabs-skill): ElevenLabs rehberi
+- [chatgpt-claude-bridge](https://github.com/denizpan/chatgpt-claude-bridge): Claude Code ile Codex'in birbirine mesaj bıraktığı yerel posta kutusu (İngilizce ve Türkçe)
 
 ## Lisans
 
